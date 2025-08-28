@@ -1,0 +1,8 @@
+{
+  "name": "match-height-vanilla",
+  "version": "0.1.0",
+  "main": "matchHeight.vanilla.js",
+  "types": "matchHeight.d.ts",
+  "author": "yama-dev",
+  "license": "MIT"
+}
